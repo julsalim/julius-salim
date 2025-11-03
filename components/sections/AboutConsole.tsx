@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { Container } from "./Container";
+import { Container } from "../ui/Container";
 import { useEffect, useState } from "react";
 
 // Simple type for animated line reveal
@@ -39,7 +39,7 @@ export function AboutConsole() {
   <section id="about" className="py-40 border-t border-[var(--color-border)] bg-[var(--color-bg)] relative">
       <Container className="max-w-5xl">
         <div className="mb-12 flex items-center gap-3">
-          <div className="relative h-8 w-8 text-[var(--color-accent)]"><Image src="/icon/terminal-icon.svg" alt="Terminal" fill /></div>
+          <div className="relative h-8 w-8 text-[var(--color-accent)]"><Image src="/icons/terminal-icon.svg" alt="Terminal" fill /></div>
           <h2 className="font-jetbrains text-sm tracking-tight text-[var(--color-text-soft)] select-none">&gt; console.about(me)</h2>
         </div>
   <div className="rounded-[calc(var(--radius-xl)*0.9)] border border-[var(--color-border)] bg-[var(--color-surface)] backdrop-blur-sm p-6 md:p-8 shadow-[0_4px_24px_-8px_rgba(0,0,0,0.4)] relative overflow-hidden" aria-label="Console styled about panel">
@@ -56,7 +56,7 @@ export function AboutConsole() {
             <code>
               {`const me = {`}\n
               {aboutLines.slice(0, visibleCount).map(l => (
-                <span key={l.id} className="block opacity-0 animate-[fadeIn_0.6s_forwards] will-change-transform [animation-delay:calc(var(--line-index)*40ms)]" style={{ ['--line-index' as any]: l.id }}>
+                <span key={l.id} className="block opacity-0 animate-[fadeIn_0.6s_forwards] will-change-transform [animation-delay:calc(var(--line-index)*40ms)]" style={{ '--line-index': l.id } as React.CSSProperties}>
                   <span className="text-[var(--color-accent-warm)]"> {l.content.split(":")[0]}:</span>
                   {l.content.substring(l.content.indexOf(":") + 1)}
                 </span>

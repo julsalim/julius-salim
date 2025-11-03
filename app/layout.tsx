@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 const cannonRegular = localFont({
   src: [
-    { path: '../public/fonts/Cannon-Regular.ttf', weight: '400', style: 'normal' },
+    { path: './fonts/Cannon-Regular.ttf', weight: '400', style: 'normal' },
   ],
   variable: '--font-cannon-regular',
   display: 'swap',
@@ -23,7 +23,7 @@ const cannonRegular = localFont({
 
 const cannonBlack = localFont({
   src: [
-    { path: '../public/fonts/Cannon-Black.ttf', weight: '900', style: 'normal' },
+    { path: './fonts/Cannon-Black.ttf', weight: '900', style: 'normal' },
   ],
   variable: '--font-cannon-black',
   display: 'swap',
@@ -31,10 +31,10 @@ const cannonBlack = localFont({
 
 const jetbrainsMono = localFont({
   src: [
-    { path: '../public/fonts/JetBrainsMono-Light.ttf', weight: '300', style: 'normal' },
-    { path: '../public/fonts/JetBrainsMono-Regular.ttf', weight: '400', style: 'normal' },
-    { path: '../public/fonts/JetBrainsMono-Medium.ttf', weight: '500', style: 'normal' },
-    { path: '../public/fonts/JetBrainsMono-Bold.ttf', weight: '700', style: 'normal' },
+    { path: './fonts/JetBrainsMono-Light.ttf', weight: '300', style: 'normal' },
+    { path: './fonts/JetBrainsMono-Regular.ttf', weight: '400', style: 'normal' },
+    { path: './fonts/JetBrainsMono-Medium.ttf', weight: '500', style: 'normal' },
+    { path: './fonts/JetBrainsMono-Bold.ttf', weight: '700', style: 'normal' },
   ],
   variable: '--font-jetbrains',
   display: 'swap',

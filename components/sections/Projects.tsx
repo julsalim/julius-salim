@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { Container } from "./Container";
+import { Container } from "../ui/Container";
 
 type Project = {
   id: string;
@@ -15,42 +15,42 @@ const projects: Project[] = [
     id: "p1",
     title: "Neon Board",
     description: "A tiny dashboard scaffold with beautiful glass surfaces and smooth interactions.",
-    icon: "/window.svg",
+    icon: "/icons/window.svg",
     tech: ["Next.js", "Tailwind", "Vercel"],
   },
   {
     id: "p2",
     title: "Edge Tools",
     description: "Utilities for building fast edge-native APIs with delightful DX.",
-    icon: "/globe.svg",
+    icon: "/icons/globe.svg",
     tech: ["Edge", "TypeScript", "REST"],
   },
   {
     id: "p3",
     title: "UI Tokens",
     description: "A compact design tokens kit for consistent theming across apps.",
-    icon: "/file.svg",
+    icon: "/icons/file.svg",
     tech: ["Design", "Tokens", "CSS"],
   },
   {
     id: "p4",
     title: "Micro SaaS Seed",
     description: "Opinionated starter with auth, billing placeholders, and clean structure.",
-    icon: "/window.svg",
+    icon: "/icons/window.svg",
     tech: ["Next.js", "Prisma", "Stripe"],
   },
   {
     id: "p5",
     title: "Image Studio",
     description: "Lightweight image pipeline with presets and progressive loading.",
-    icon: "/globe.svg",
+    icon: "/icons/globe.svg",
     tech: ["Next/Image", "CDN", "Perf"],
   },
   {
     id: "p6",
     title: "Docs Minimal",
     description: "Focused documentation theme with great typography and keyboard nav.",
-    icon: "/file.svg",
+    icon: "/icons/file.svg",
     tech: ["MDX", "Next.js", "Search"],
   },
 ];

@@ -1,8 +1,5 @@
-import { Hero } from "../components/Hero";
-import { NavBar } from "../components/NavBar";
-import { Container } from "../components/Container";
-import { AboutConsole } from "../components/AboutConsole";
-import { Projects } from "../components/Projects";
+import { Hero, NavBar, Projects } from "@/components/sections";
+import { Container } from "@/components/ui";
 
 export default function Home() {
   return (
@@ -15,7 +12,7 @@ export default function Home() {
             <span className="text-[var(--color-text)] font-jetbrains text-2xl font-">console.about(me)</span>
             <div className="text-[var(--color-text)] leading-relaxed text-xl text-justify flex flex-col gap-2">
               <p>
-                Hi, I'm Julius — a software engineer who enjoys turning ideas into efficient and user-friendly applications. I've worked across both front-end and back-end, with experience ranging from JavaScript and modern frameworks like React and Next.js, to back-end development with Node.js, Express, and Java Spring. I also like exploring cloud platforms and databases, where I’ve tinkered with tools like Vercel, Supabase, and a mix of relational databases.
+                Hi, I&apos;m Julius — a software engineer who enjoys turning ideas into efficient and user-friendly applications. I&apos;ve worked across both front-end and back-end, with experience ranging from JavaScript and modern frameworks like React and Next.js, to back-end development with Node.js, Express, and Java Spring. I also like exploring cloud platforms and databases, where I’ve tinkered with tools like Vercel, Supabase, and a mix of relational databases.
               </p>
               <p>
                 Professionally, I contribute to enterprise-scale systems at
@@ -39,7 +36,7 @@ export default function Home() {
                 , working across both backend services and frontend applications that serve millions of users daily.
               </p>
               <p>
-                Personally, I love experimenting with smaller projects that let me learn, break, and rebuild. Outside of coding, you'll find me keeping up with tech trends, sketching new ideas, or just enjoying coffee while thinking about what to build next.
+                Personally, I love experimenting with smaller projects that let me learn, break, and rebuild. Outside of coding, you&apos;ll find me keeping up with tech trends, sketching new ideas, or just enjoying coffee while thinking about what to build next.
               </p>
             </div>
           </Container>
