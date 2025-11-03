@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Design System
+
+Lihat `DESIGN_SYSTEM.md` untuk panduan lengkap brand & UI tokens (warna, typografi, spacing, elevasi, motion). Semua token inti telah ditambahkan ke `app/globals.css` sebagai CSS variables dan siap dipakai melalui kelas utilitas Tailwind (misal: `bg-[var(--color-bg)]`, `text-[var(--color-text-soft)]`).
+
+Contoh cepat button primer:
+
+```tsx
+<button className="rounded-[var(--radius-md)] bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white transition-colors duration-[var(--duration-base)] hover:bg-[var(--color-accent-hover)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--color-accent-bg)]">
+	Start
+</button>
+```
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

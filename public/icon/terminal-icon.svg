@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <rect x="3" y="6" width="26" height="20" rx="5" ry="5" fill="url(#panel)" stroke="currentColor" stroke-width="1.5" />
+  <path d="M10 14.5L6.8 12.2a.6.6 0 01.05-1.02l.25-.12a.8.8 0 01.74.05l4.34 2.77a.8.8 0 010 1.34L7.84 18a.8.8 0 01-.77-.02l-.24-.13a.6.6 0 01-.02-1.03L10 14.5z" fill="currentColor" />
+  <rect x="14.75" y="17.25" width="7.5" height="1.5" rx="0.75" fill="currentColor" />
+  <defs>
+    <linearGradient id="panel" x1="3" y1="6" x2="29" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="var(--color-surface)" />
+      <stop offset="100%" stop-color="var(--color-bg-alt)" />
+    </linearGradient>
+  </defs>
+</svg>
