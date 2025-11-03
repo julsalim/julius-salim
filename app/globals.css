@@ -92,8 +92,8 @@ body {
 @media (prefers-reduced-motion: reduce) { .neon-brand::before, .neon-brand::after { filter: blur(14px); } }
 
 /* Font Utilities */
-.font-cannon-regular { font-family: var(--font-cannon-regular), var(--font-geist-sans), system-ui, sans-serif; font-weight:400; }
-.font-cannon-black { font-family: var(--font-cannon-black), var(--font-geist-sans), system-ui, sans-serif; font-weight:900; letter-spacing:-0.03em; }
+.font-cannon-regular { font-family: var(--font-cannon-regular), system-ui, sans-serif; font-weight:400; }
+.font-cannon-black { font-family: var(--font-cannon-black), system-ui, sans-serif; font-weight:900; letter-spacing:-0.03em; }
 
 /* Monospace Utility */
 .font-jetbrains { font-family: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
